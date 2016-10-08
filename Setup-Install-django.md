@@ -39,5 +39,5 @@ Quit the server with CTRL-BREAK.
 Not Found: /favicon.ico
 [08/Oct/2016 17:42:12] "GET /favicon.ico HTTP/1.1" 404 1937
 ```
-![django startup page after succesful installation](http://s017.radikal.ru/i401/1610/62/d62901fa0e29.png)
+![django startup page after succesful installation](http://s019.radikal.ru/i613/1610/38/2e300081bc31.png)
 
