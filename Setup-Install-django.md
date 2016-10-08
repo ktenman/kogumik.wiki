@@ -10,5 +10,5 @@ Teeme valmis rakenduse, mille nimeks on 'kogumik'
 
 Genereerime sqlite andmebaasi failid projekti
 
-`cd kogumik
-python manage.py migrate`
+`cd kogumik`
+`python manage.py migrate`
