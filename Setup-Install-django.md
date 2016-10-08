@@ -1,6 +1,6 @@
 Kui python3 pole veel installitud, siis installeerimise juhend siin **[@ Django Girls.org](https://tutorial.djangogirls.org/en/installation/)**
 
-** Installeerime arvutisse django tarkvara moodulid
+### Installeerime arvutisse django tarkvara moodulid
 
 `pip install django`
 
