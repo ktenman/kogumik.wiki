@@ -1,10 +1,14 @@
-If You don't have installed python3 yet, then check out this awesome tutorial here **[@ Django Girls.org](https://tutorial.djangogirls.org/en/installation/)**
+Kui python3 pole veel installitud, siis installeerimise juhend siin **[@ Django Girls.org](https://tutorial.djangogirls.org/en/installation/)**
 
-Install django using Python Package Index
 
+Installeerime arvutisse django tarkvara moodulid
 `pip install django`
 
-Let's start a new project called 'kogumik'
 
+Teeme valmis rakenduse, mille nimeks on 'kogumik'
 `django-admin startproject kogumik`
 
+
+Genereerime sqlite andmebaasi failid projekti
+`cd kogumik
+python manage.py migrate`
