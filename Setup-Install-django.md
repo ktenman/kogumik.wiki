@@ -1,3 +1,4 @@
+## Django paigaldus
 > Kui python3 pole veel installitud, siis installeerimise juhend siin **[@ Django Girls.org](https://tutorial.djangogirls.org/en/installation/)**
 
 Installeerime arvutisse django tarkvara moodulid
@@ -40,4 +41,10 @@ Not Found: /favicon.ico
 [08/Oct/2016 17:42:12] "GET /favicon.ico HTTP/1.1" 404 1937
 ```
 ![django startup page after succesful installation](http://s019.radikal.ru/i613/1610/38/2e300081bc31.png)
+
+## Alamprogrammi paigaldus
+```
+ctrl + c
+django-admin startapp books
+```
 
