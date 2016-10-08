@@ -24,7 +24,7 @@ Serveri käivitus
 python manage.py runserver
 ```
 
-> [ http://127.0.0.1:8000/]( http://127.0.0.1:8000/) või [http://localhost:8000/](http://localhost:8000/)
+> Nüüd peaks server töötama lokaalselt pordil 8000: [ http://127.0.0.1:8000/]( http://127.0.0.1:8000/) või [http://localhost:8000/](http://localhost:8000/)
 
 Kui kõik läks edukalt, siis konsooli aknas peaks kuvama midagi sarnast:
 ```
@@ -39,3 +39,5 @@ Quit the server with CTRL-BREAK.
 Not Found: /favicon.ico
 [08/Oct/2016 17:42:12] "GET /favicon.ico HTTP/1.1" 404 1937
 ```
+![django startup page after succesful installation](http://s017.radikal.ru/i401/1610/62/d62901fa0e29.png)
+
