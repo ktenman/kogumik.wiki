@@ -18,3 +18,24 @@ Genereerime sqlite andmebaasi failid projekti
 cd kogumik
 python manage.py migrate
 ```
+
+Serveri käivitus
+```
+python manage.py runserver
+```
+
+> [ http://127.0.0.1:8000/]( http://127.0.0.1:8000/) või [http://localhost:8000/](http://localhost:8000/)
+
+Kui kõik läks edukalt, siis konsooli aknas peaks kuvama midagi sarnast:
+```
+Performing system checks...
+
+System check identified no issues (0 silenced).
+October 08, 2016 - 17:41:40
+Django version 1.10.2, using settings 'kogumik.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+[08/Oct/2016 17:42:11] "GET / HTTP/1.1" 200 1767
+Not Found: /favicon.ico
+[08/Oct/2016 17:42:12] "GET /favicon.ico HTTP/1.1" 404 1937
+```
