@@ -12,6 +12,7 @@
 
 > [6. Mitu mitmele seose loomine](6.-Mitu-mitmele-seose-loomine)
 
+* PyCharm 2016.1.3
 * Python 3.5.1 (aga peaks ka töötama 3.5.*)
 * Django 1.10.2
 
