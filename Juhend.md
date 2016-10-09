@@ -47,8 +47,3 @@ Not Found: /favicon.ico
 ctrl + c
 django-admin startapp books
 ```
-
-Iga arenduse käigus on lahutamatu osaks vigade leidmise tarkvara, seega paigaldame ka selle
-```
-pip install django-debug-toolbar
-```
