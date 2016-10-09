@@ -4,6 +4,6 @@
 
 > [3.-Andmete-salvestus-andmebaasi](3.-Andmete-salvestus-andmebaasi)
 
-> [4.-Administraatori-%C3%B5igustega-kasutaja-loomine](4.-Administraatori-%C3%B5igustega-kasutaja-loomine)
+> [4.-Administraatoriõigustega-kasutaja-loomine](4.-Administraatori-%C3%B5igustega-kasutaja-loomine)
 
 > [5.-Mudelite-administreerimine](5.-Mudelite-administreerimine)
