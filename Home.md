@@ -1,1 +1,1 @@
-> [book](Home) ▸ **Setup**
+> [book](1.-Paigaldus-juhend) ▸ **Setup**
