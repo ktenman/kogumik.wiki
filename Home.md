@@ -1,1 +1,1 @@
-Welcome to the django wiki!
+> [book](Home) ▸ **Setup**
