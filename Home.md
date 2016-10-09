@@ -1,4 +1,4 @@
-> [1. Paigaldus juhend](1.-Paigaldus-juhend)
+> [1. Paigaldusjuhend](1.-Paigaldusjuhend)
 
 > [2. Mudelite loomine](2.-Mudelite-loomine)
 
