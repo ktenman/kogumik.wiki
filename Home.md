@@ -1,5 +1,7 @@
 # Python Django Õppejuhend
 
+## Sisukord
+
 > [1. Paigaldusjuhend](1.-Paigaldusjuhend)
 
 > [2. Mudelite loomine](2.-Mudelite-loomine)
@@ -11,6 +13,8 @@
 > [5. Mudelite administreerimine](5.-Mudelite-administreerimine)
 
 > [6. Mitu mitmele seose loomine](6.-Mitu-mitmele-seose-loomine)
+
+> [7. Mudelite täiustamine](7.-Mudelite-t%C3%A4iustamine)
 
 * PyCharm 2016.2.3
 * Python v3.5.1 (aga peaks ka töötama 3.5.*)
