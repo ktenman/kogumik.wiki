@@ -1,9 +1,18 @@
 > [1. Paigaldus juhend](1.-Paigaldus-juhend)
 
-> [2. Mudelite-loomine](2.-Mudelite-loomine)
+> [2. Mudelite loomine](2.-Mudelite-loomine)
 
-> [3. Andmete-salvestus-andmebaasi](3.-Andmete-salvestus-andmebaasi)
+> [3. Andmete salvestus andmebaasi](3.-Andmete-salvestus-andmebaasi)
 
-> [4. Administraatoriõigustega-kasutaja-loomine](4.-Administraatori-%C3%B5igustega-kasutaja-loomine)
+> [4. Administraatoriõigustega kasutaja loomine](4.-Administraatori-%C3%B5igustega-kasutaja-loomine)
 
-> [5. Mudelite-administreerimine](5.-Mudelite-administreerimine)
+> [5. Mudelite administreerimine](5.-Mudelite-administreerimine)
+
+> [6. Mitu mitmele seose loomine](6.-Mitu-mitmele-seose-loomine)
+
+[![Creative Commons License][image-1]][1]  
+ This work is licensed under a [Creative Commons Attribution 4.0 International License][1].
+ 
+ [1]:    http://creativecommons.org/licenses/by/4.0/
+ 
+ [image-1]:    http://i.creativecommons.org/l/by/3.0/80x15.png
