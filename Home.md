@@ -2,7 +2,7 @@
 
 ## Sissejuhatus - rakenduse idee
 
-Olgu eesmärgiks tehtna lihtne veebirakendus, mille kaudu on võimalik hallata raamatuid ja autoreid. Seega andmebaas omakorda koosneks kahest relatsioonilisest tabelist.
+Olgu eesmärgiks teha lihtne veebirakendus, mis kasutaks relatsioonilist andmebaasi. Kahte andmebaasi tabelit (raamatud ja autorid) oleks võimalik hallata nii administraatori, kui ka tavakasutaja vaates.
 
 ## Sisukord
 
