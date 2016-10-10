@@ -27,7 +27,7 @@ Seega rakenduse loomise käigus tutvuksime järgnevate aspektidega:
 
 > [8. Raamatute administreerimine](8.-Raamatute-administreerimine)
 
-## Kokkuvõte
+## Kasutatav tarkvara
 
 * PyCharm 2016.2.3
 * Python v3.5.1 (aga peaks ka töötama 3.5.*)
