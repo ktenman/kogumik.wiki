@@ -2,9 +2,9 @@
 
 ## Sissejuhatus - rakenduse idee
 
-Olgu eesmärgiks teha lihtne veebirakendus, mis kasutaks relatsioonilist andmebaasi. Kahte andmebaasi tabelit (raamatud ja autorid) oleks võimalik hallata nii administraatori, kui ka tavakasutaja vaates. 
+Olgu eesmärgiks teha lihtne veebirakendus, mis kasutaks relatsioonilist andmebaasi. Kahte andmebaasi tabelit (raamatud ja autorid) oleks võimalik hallata nii administraatori, kui ka tavakasutaja vaates. Tunnetaksime, kuidas toimub MVT (model-view-template) ehk mudel-vaade-šabloon.
 
-Seega laias laastus jaotaks rakenduse loomist järgnevateks etappideks:
+Seega rakenduse loomise käigus tutvuksime järgnevate aspektidega:
 * mudelid ja mitu-mitmele seose loomine
 * mudelite andmebaasi salvestus ja lihtsamata filtrite rakendamine
 * mudelite haldamine administraatori vaates
