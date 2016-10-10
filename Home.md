@@ -2,7 +2,10 @@
 
 ## Sissejuhatus - rakenduse idee
 
-Olgu eesmärgiks teha lihtne veebirakendus, mis kasutaks relatsioonilist andmebaasi. Kahte andmebaasi tabelit (raamatud ja autorid) oleks võimalik hallata nii administraatori, kui ka tavakasutaja vaates.
+Olgu eesmärgiks teha lihtne veebirakendus, mis kasutaks relatsioonilist andmebaasi. Kahte andmebaasi tabelit (raamatud ja autorid) oleks võimalik hallata nii administraatori, kui ka tavakasutaja vaates. Seega laias laastaks jaotakse järgnevateks etappideks:
+* mudelid ja mitu-mitmele seose loomine
+* mudelite andmebaasi salvestus ja lihtsamata filtrite rakendamine
+* mudelite haldamine administraatori vaates
 
 ## Sisukord
 
