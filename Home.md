@@ -1,5 +1,9 @@
 # Python Django Õppejuhend
 
+## Sissejuhatus - rakenduse idee
+
+Olgu eesmärgiks tehtna lihtne veebirakendus, mille kaudu on võimalik hallata raamatuid ja autoreid. Seega andmebaas omakorda koosneks kahest relatsioonilisest tabelist.
+
 ## Sisukord
 
 > [1. Paigaldusjuhend](1.-Paigaldusjuhend)
