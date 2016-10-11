@@ -27,7 +27,9 @@ Seega rakenduse loomise käigus tutvuksime järgnevate aspektidega:
 
 > [8. Raamatute administreerimine](08.-Raamatute-administreerimine)
 
-> [09. Linkide šabloonid (urls)](09.-Linkide-%C5%A1abloonid-(urls))
+> [9. Linkide šabloonid (urls)](09.-Linkide-%C5%A1abloonid-(urls))
+
+> [10. views, html...](10.-views,-html)
 
 ## Kasutatav tarkvara
 
