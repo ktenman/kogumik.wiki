@@ -30,5 +30,5 @@ Seega rakenduse loomise käigus tutvuksime järgnevate aspektidega:
 ## Kasutatav tarkvara
 
 * PyCharm 2016.2.3
-* Python v3.5.1 (aga peaks ka töötama 3.5.*)
+* Python v3.5.2
 * Django v1.10.2
