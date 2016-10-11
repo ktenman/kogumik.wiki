@@ -11,21 +11,21 @@ Seega rakenduse loomise käigus tutvuksime järgnevate aspektidega:
 
 ## Sisukord
 
-> [1. Paigaldusjuhend](1.-Paigaldusjuhend)
+> [1. Paigaldusjuhend](01.-Paigaldusjuhend)
 
-> [2. Mudelite loomine](2.-Mudelite-loomine)
+> [2. Mudelite loomine](02.-Mudelite-loomine)
 
-> [3. Andmete salvestus andmebaasi](3.-Andmete-salvestus-andmebaasi)
+> [3. Andmete salvestus andmebaasi](03.-Andmete-salvestus-andmebaasi)
 
-> [4. Administraatoriõigustega kasutaja loomine](4.-Administraatori-%C3%B5igustega-kasutaja-loomine)
+> [4. Administraatoriõigustega kasutaja loomine](04.-Administraatori-%C3%B5igustega-kasutaja-loomine)
 
-> [5. Mudelite administreerimine](5.-Mudelite-administreerimine)
+> [5. Mudelite administreerimine](05.-Mudelite-administreerimine)
 
-> [6. Mitu mitmele seose loomine](6.-Mitu-mitmele-seose-loomine)
+> [6. Mitu mitmele seose loomine](06.-Mitu-mitmele-seose-loomine)
 
-> [7. Mudelite täiustamine](7.-Mudelite-t%C3%A4iustamine)
+> [7. Mudelite täiustamine](07.-Mudelite-t%C3%A4iustamine)
 
-> [8. Raamatute administreerimine](8.-Raamatute-administreerimine)
+> [8. Raamatute administreerimine](08.-Raamatute-administreerimine)
 
 ## Kasutatav tarkvara
 
