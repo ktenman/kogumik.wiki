@@ -29,7 +29,7 @@ Seega rakenduse loomise käigus tutvuksime järgnevate aspektidega:
 
 > [9. Linkide šabloonid (urls)](09.-Linkide-%C5%A1abloonid-(urls))
 
-> [10. views, html...](10.-views,-html)
+> [10. Funktsioonipõhiline vaade](10.-Funktsioonip%C3%B5hiline-vaade)
 
 ## Kasutatav tarkvara
 
