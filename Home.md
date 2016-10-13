@@ -31,6 +31,8 @@ Seega rakenduse loomise käigus tutvuksime järgnevate aspektidega:
 
 > [10. Funktsioonipõhiline vaade](10.-Funktsioonip%C3%B5hiline-vaade)
 
+> [11. Klassipõhine-vaade](11.-Klassip%C3%B5hine-vaade)
+
 ## Kasutatav tarkvara
 
 * PyCharm 2016.2.3
