@@ -1,4 +1,4 @@
-# Python Django Õppejuhend
+# Python Django Raamistik. Õppejuhend (eestikeelne õppematerjal)
 
 ## Sissejuhatus - rakenduse idee
 
