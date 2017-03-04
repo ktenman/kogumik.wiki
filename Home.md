@@ -33,6 +33,8 @@ Seega rakenduse loomise käigus tutvuksime järgnevate aspektidega:
 
 > [11. Klassipõhine vaade](11.-Klassip%C3%B5hine-vaade)
 
+> [12. Genereeritud klassipõhine vaade](12. Genereeritud klassipõhine vaade)
+
 ## Kasutatav tarkvara
 
 * PyCharm 2016.2.3
