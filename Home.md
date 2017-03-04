@@ -35,6 +35,8 @@ Seega rakenduse loomise käigus tutvuksime järgnevate aspektidega:
 
 > [12. Genereeritud klassipõhine vaade](12. Genereeritud klassipõhine vaade)
 
+> [13. Korduste vältimine](13. Korduste vältimine)
+
 ## Kasutatav tarkvara
 
 * PyCharm 2016.2.3
